@@ -46,6 +46,9 @@ I direct the <a href="https://chokurei.github.io/eies-lab-site/" target="_blank"
 <div class="scrollable-section">
 
 
+- <em>2026.11 </em>:  🎉 Our paper <em>Satellite-derived global photovoltaic surface temperature ... </em> has been accepted by <em>APEN </em>
+<br/>
+
 - <em>2026.10 </em>:  🎉 Our paper <em>Terrain-aware end-to-end deep learning for temporally ... </em> has been accepted by <em>APEN </em>
 <br/>
 
