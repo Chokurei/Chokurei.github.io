@@ -46,6 +46,9 @@ I direct the <a href="https://chokurei.github.io/eies-lab-site/" target="_blank"
 <div class="scrollable-section">
 
 
+- <em>2026.12 </em>:  🎤 Session Chair & Invited Talk, <em>Climate-Resilient Urban Infrastructure Systems</em>, <em>ACES 2026, Nanjing, China</em>
+<br/>
+
 - <em>2026.11 </em>:  🎉 Our paper <em>Satellite-derived global photovoltaic surface temperature ... </em> has been accepted by <em>APEN </em>
 <br/>
 
