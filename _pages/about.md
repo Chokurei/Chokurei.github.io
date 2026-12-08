@@ -46,6 +46,9 @@ I direct the <a href="https://chokurei.github.io/eies-lab-site/" target="_blank"
 <div class="scrollable-section">
 
 
+- <em>2026.12 </em>:  🎤 Session Chair & Invited Talk, <em>AI for Energy</em>, <em>CUE 2026, Shenzhen, China</em>
+<br/>
+
 - <em>2026.12 </em>:  🎤 Session Chair & Invited Talk, <em>Climate-Resilient Urban Infrastructure Systems</em>, <em>ACES 2026, Nanjing, China</em>
 <br/>
 
