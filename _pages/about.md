@@ -306,6 +306,27 @@ My research is organized around one closed loop, **Energy–Information–Action
 
 <div class="publications-container">
 
+- Xu, J., <strong>Guo, Z.</strong>*, Dong, K., Liu, X., Yu, Q., Zhang, J., & Yan, J. (2027). Terrain-aware end-to-end deep learning for temporally flexible rooftop photovoltaic potential assessment. Applied Energy, 427, 128986.
+<br/>
+
+- Deng, R., Liu, Y., <strong>Guo, Z.</strong>*, Xu, X., Zheng, F., Chen, Q., Chen, Y., & Yan, J. (2027). Label-efficient global centralized and distributed photovoltaic segmentation via hierarchical CLIP-calibrated active learning. Applied Energy, 427, 129110.
+<br/>
+
+- Liao, X., <strong>Guo, Z.</strong>*, Liu, J., Zhang, Y., & Yan, J. (2026). Satellite-derived global photovoltaic surface temperature reveals the energy, economic, and carbon penalties of thermal stress. Applied Energy (accepted).
+<br/>
+
+- Tan, H., Yang, X., Liu, X., Xu, J., <strong>Guo, Z.</strong>*, Chen, Y., Liu, J., Zhou, Z., & Yan, J. (2026). Passive cooling to mitigate climate-induced performance losses in photovoltaics. Cell Reports Physical Science.
+<br/>
+
+- Deng, R., <strong>Guo, Z.</strong>*, Zhang, P., Li, J., Xu, X., Chen, Q., Chen, Y., & Yan, J. (2026). PANEL: A photovoltaic-specific vision-language model for zero-shot and few-shot PV interpretation tasks in remote sensing. ISPRS Journal of Photogrammetry and Remote Sensing, 238, 337-355.
+<br/>
+
+- Dong, K., <strong>Guo, Z.</strong>*, Yu, Q., Xu, J., Liu, X., & Yan, J. (2026). Instantaneous urban facade PV potential assessment: An end-to-end deep learning framework for arbitrary planning horizons. Applied Energy, 409, 127357.
+<br/>
+
+- Xu, X., Deng, R., Cao, Q., <strong>Guo, Z.</strong>*, Chen, Y., & Yan, J. (2026). Leveraging Pretrained Diffusion Model for Semantic 3-D Reconstruction From Monocular Remote Sensing Image. IEEE Transactions on Geoscience and Remote Sensing, 64, 1-16.
+<br/>
+
 - Tan, H., <strong>Guo, Z.</strong>*, Li, J., Chen, Y., ... & Yan, J. (2026). Synthesizing Images with Aligned Masks Using Text-to-Image Based Generative AI for Robust PV Segmentation. Renewable Energy, 125217.
 <br/>
 
